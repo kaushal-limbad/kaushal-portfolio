@@ -29,7 +29,7 @@
                                     </div>
                                     <div class="flex flex-col gap-[10px] justify-center">
                                         <h4 class="text-2xl font-light">Phone</h4>
-                                        <a href="#" class="text-lg font-light text-white/60">(302) 555-0107</a>
+                                        <a href="tel:+919327852411" class="text-lg font-light text-white/60">(932) 785-2411</a>
                                     </div>
                                 </div>
                                 <div class="flex gap-[24px] items-center">
@@ -47,7 +47,7 @@
                                     </div>
                                     <div class="flex flex-col gap-[10px] justify-center">
                                         <h4 class="text-2xl font-light">Email</h4>
-                                        <a href="#" class="text-lg font-light text-white/60">tanya.hill@example.com</a>
+                                        <a href="mailto:limbadkaushal@gmail.com" class="text-lg font-light text-white/60">limbadkaushal@gmail.com</a>
                                     </div>
                                 </div>
                             </div>

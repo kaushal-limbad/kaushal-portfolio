@@ -7,56 +7,87 @@
 
                 <div class="grid grid-cols-2 gap-20 sm:grid-cols-1">
                     <div class="w-[100%] h-[stretch] bg-dark-void border border-dark-normal rounded-20 px-13 py-13 text-center flex flex-col gap-[40px] lg:px-4 lg:py-8 md:px-8 md:py-8 sm:px-8 sm:py-8 box-out">
-                        <h3 class="flex flex-col text-3xl text-left font-medium">UI/UX<span class="ms-7 lg:ms-6">Design</span></h3>
+                        <h3 class="flex flex-col text-3xl text-left font-medium">WordPress<span class="ms-7 lg:ms-6">Development</span></h3>
                         <div class="w-[100px] h-[100px] rounded-[50px] border border-[#9747ff] flex justify-center items-center">
-                            <img src="image/ui-1.webp" alt="">
+                            <img src="image/social.png" alt="" class="w-[60px]">
                         </div>
-                        <p class="text-white/70 text-left font-light text-lg">Welcome to our UI/UX Design Showcase, where creativity meets functionality. Dive world where user experience is paramount, and portfolio and witness the art of user-centric design that elevates digital experiences to new heights.</p>
+                        <p class="text-white/70 text-left font-light text-lg">
+                            Building and customizing WordPress websites with responsive layouts and user-friendly designs. I work with WordPress and website-building tools to create professional websites for different business needs.
+                        </p>
                     </div>
 
                     <div class="w-[100%] h-[stretch] bg-dark-void border border-dark-normal rounded-20 px-13 py-13 text-center flex flex-col gap-[40px] lg:px-4 lg:py-8 md:px-8 md:py-8 sm:px-8 sm:py-8 box-out">
-                        <h3 class="flex flex-col text-3xl text-left font-medium">Digital<span class="ms-7 lg:ms-6">Drawing</span></h3>
-                        <div class="w-[100px] h-[100px] rounded-[50px] border border-[#FF6900] flex justify-center items-center">
-                            <img src="image/markeding-icon.webp" alt="">
+                        <h3 class="flex flex-col text-3xl text-left font-medium">WooCommerce<span class="ms-7 lg:ms-6">Development</span></h3>
+                        <div class="w-[100px] h-[100px] rounded-[50px] border border-[#9747ff] flex justify-center items-center">
+                            <img src="image/purchase.png" alt="" class="w-[60px]">
                         </div>
-                        <p class="text-white/70 text-left font-light text-lg">Unlock your brand's potential with Digital Marketing expertise. From strategic campaigns to engaging content, we navigate the digital landscape to elevate your online presence and drive meaningful connections.</p>
+                        <p class="text-white/70 text-left font-light text-lg">
+                            Creating and customizing WooCommerce stores with product pages, shopping functionality and responsive layouts to provide a smooth online shopping experience.
+                        </p>
                     </div>
 
                     <div class="w-[100%] h-[stretch] bg-dark-void border border-dark-normal rounded-20 px-13 py-13 text-center flex flex-col gap-[40px] lg:px-4 lg:py-8 md:px-8 md:py-8 sm:px-8 sm:py-8 box-out">
-                        <h3 class="flex flex-col text-3xl text-left font-medium">Programming<span class="ms-7 lg:ms-6">Hero</span></h3>
-                        <div class="w-[100px] h-[100px] rounded-[50px] border border-[#CDFF00] flex justify-center items-center">
-                            <img src="image/identify.webp" alt="">
+                        <h3 class="flex flex-col text-3xl text-left font-medium">GoHighLevel<span class="ms-7 lg:ms-6">Development</span></h3>
+                        <div class="w-[100px] h-[100px] rounded-[50px] border border-[#9747ff] flex justify-center items-center">
+                            <img src="image/program.png" alt="" class="w-[60px]">
                         </div>
-                        <p class="text-white/70 text-left font-light text-lg">Crafting brand identities that resonate. Our Brand Identity portfolio showcases unique logos, color schemes, and style guides that leave a lasting impression, defining your brand with visual excellence.</p>
+                        <p class="text-white/70 text-left font-light text-lg">
+                            Working with GoHighLevel to build landing pages, funnels, forms and workflow automations that help businesses manage leads and improve their customer follow-up processes.
+                        </p>
                     </div>
 
                     <div class="w-[100%] h-[stretch] bg-dark-void border border-dark-normal rounded-20 px-13 py-13 text-center flex flex-col gap-[40px] lg:px-4 lg:py-8 md:px-8 md:py-8 sm:px-8 sm:py-8 box-out">
                         <h3 class="flex flex-col text-3xl text-left font-medium">Web<span class="ms-7 lg:ms-6">Development</span></h3>
-                        <div class="w-[100px] h-[100px] rounded-[50px] border border-[#FFCE32] flex justify-center items-center">
-                            <img src="image/web-dev.webp" alt="">
+                        <div class="w-[100px] h-[100px] rounded-[50px] border border-[#9747ff] flex justify-center items-center">
+                            <img src="image/responsive-app.png" alt="" class="w-[60px]">
                         </div>
-                        <p class="text-white/70 text-left font-light text-lg">Elevate your online presence with Web Development expertise. portfolio showcases visually stunning and functionally robust websites, meticulously crafted captivate audiences and drive digital success.</p>
+                        <p class="text-white/70 text-left font-light text-lg">
+                            Developing responsive and user-friendly websites using platforms such as Webflow and ClickFunnels, along with front-end technologies like HTML, CSS and Bootstrap.
+                        </p>
                     </div>
+
+                    
+
+                
                 </div>
 
 
                 <div class="flex gap-20 lg:flex-wrap md:flex-wrap sm:flex-wrap">
-                    <div class="w-[25%] flex flex-col gap-20 lg:w-[48.9%] md:w-[48.5%] sm:w-[100%] lg:order-2 md:order-2 sm:order-2">
+                    <div class="w-[25%] flex flex-col gap-20 lg:w-[48.9%] md:w-[48.5%] sm:w-[100%] lg:order-2 md:order-2 sm:order-2 box-out">
                         <div
-                            class="w-[100%] h-[stretch] bg-dark-void border border-dark-normal rounded-20 px-13 py-13 text-center flex flex-col gap-[20px] lg:px-4 lg:py-8 md:px-8 md:py-8 sm:px-8 sm:py-8 box-out">
+                            class="w-[100%] h-[stretch] bg-dark-void border border-dark-normal rounded-20 px-13 py-13 text-center flex flex-col gap-[20px] lg:px-4 lg:py-8 md:px-8 md:py-8 sm:px-8 sm:py-8">
                             <div class="flex gap-20 justify-center">
-                                        <a href="#" class="block w-[100px] h-[100px] min-w-[100px] border rounded-[50%] border-mine-shaft-normal flex justify-center items-center lg:w-[80px] lg:h-[80px] lg:min-w-[80px] md:w-[80px] md:h-[80px] md:min-w-[80px]">
-                                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
-                                                <path d="M3.33594 20H15.0026C17.8359 20 20.0026 22.1667 20.0026 25C20.0026 27.8333 17.8359 30 15.0026 30H5.0026C4.0026 30 3.33594 29.3333 3.33594 28.3333V11.6667C3.33594 10.6667 4.0026 10 5.0026 10H13.3359C16.1693 10 18.3359 12.1667 18.3359 15C18.3359 17.8333 16.1693 20 13.3359 20H3.33594Z" stroke="white" stroke-width="1.5" stroke-miterlimit="10"></path>
-                                                <path d="M23.3359 23.3327H36.6693C36.6693 19.666 33.6693 16.666 30.0026 16.666C26.3359 16.666 23.3359 19.666 23.3359 23.3327ZM23.3359 23.3327C23.3359 26.9993 26.3359 29.9993 30.0026 29.9993H32.8359" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
-                                                <path d="M32.5 12.5H27.5" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <a href="https://www.linkedin.com/in/kaushal-limbad/" target="_blank"
+                                            class="block w-[100px] h-[100px] min-w-[100px] border rounded-[50%] border-mine-shaft-normal flex justify-center items-center lg:w-[80px] lg:h-[80px] lg:min-w-[80px] md:w-[80px] md:h-[80px] md:min-w-[80px]">
+                                            
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40"
+                                                viewBox="0 0 40 40" fill="none">
+                                                <path d="M10 15.5V30"
+                                                    stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+                                                <path d="M10 10V10.1"
+                                                    stroke="white" stroke-width="3" stroke-linecap="round"/>
+                                                <path d="M17 30V15.5"
+                                                    stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+                                                <path d="M17 21.5C17 18.2 19.1 15.5 22.3 15.5C25.5 15.5 27 17.8 27 21V30"
+                                                    stroke="white" stroke-width="1.8"
+                                                    stroke-linecap="round" stroke-linejoin="round"/>
                                             </svg>
+
                                         </a>
-                                        <a href="#" class="block w-[100px] h-[100px] min-w-[100px] border rounded-[50%] border-mine-shaft-normal flex justify-center items-center lg:w-[80px] lg:h-[80px] lg:min-w-[80px] md:w-[80px] md:h-[80px] md:min-w-[80px]">
-                                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
-                                                <path d="M15.0026 36.6673H25.0026C33.3359 36.6673 36.6693 33.334 36.6693 25.0007V15.0007C36.6693 6.66732 33.3359 3.33398 25.0026 3.33398H15.0026C6.66927 3.33398 3.33594 6.66732 3.33594 15.0007V25.0007C3.33594 33.334 6.66927 36.6673 15.0026 36.6673Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
-                                                <path d="M19.9974 25.8327C23.2191 25.8327 25.8307 23.221 25.8307 19.9993C25.8307 16.7777 23.2191 14.166 19.9974 14.166C16.7757 14.166 14.1641 16.7777 14.1641 19.9993C14.1641 23.221 16.7757 25.8327 19.9974 25.8327Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
-                                                <path d="M29.3961 11.6673H29.4154" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <a href="https://www.instagram.com/kaushal_limbad_001/" target="_blank"
+                                            class="block w-[100px] h-[100px] min-w-[100px] border rounded-[50%] border-mine-shaft-normal flex justify-center items-center lg:w-[80px] lg:h-[80px] lg:min-w-[80px] md:w-[80px] md:h-[80px] md:min-w-[80px]">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40"
+                                                viewBox="0 0 40 40" fill="none">
+                                                <path
+                                                    d="M15.0026 36.6673H25.0026C33.3359 36.6673 36.6693 33.334 36.6693 25.0007V15.0007C36.6693 6.66732 33.3359 3.33398 25.0026 3.33398H15.0026C6.66927 3.33398 3.33594 6.66732 3.33594 15.0007V25.0007C3.33594 33.334 6.66927 36.6673 15.0026 36.6673Z"
+                                                    stroke="white" stroke-width="1.5" stroke-linecap="round"
+                                                    stroke-linejoin="round"></path>
+                                                <path
+                                                    d="M19.9974 25.8327C23.2191 25.8327 25.8307 23.221 25.8307 19.9993C25.8307 16.7777 23.2191 14.166 19.9974 14.166C16.7757 14.166 14.1641 16.7777 14.1641 19.9993C14.1641 23.221 16.7757 25.8327 19.9974 25.8327Z"
+                                                    stroke="white" stroke-width="1.5" stroke-linecap="round"
+                                                    stroke-linejoin="round"></path>
+                                                <path d="M29.3961 11.6673H29.4154" stroke="white" stroke-width="2"
+                                                    stroke-linecap="round" stroke-linejoin="round"></path>
                                             </svg>
                                         </a>
                                     </div>
@@ -70,22 +101,103 @@
                                     </a>
                         </div>
                     </div>
-                    <div class="w-[50%] flex flex-col gap-20 lg:w-[100%] md:w-[100%] sm:w-[100%] lg:order-1 md:order-1 sm:order-1">
+                    <div class="w-[50%] flex flex-col gap-20 lg:w-[100%] md:w-[100%] sm:w-[100%] lg:order-1 md:order-1 sm:order-1 box-out">
                         <div
-                            class="w-[100%] h-[stretch] bg-dark-void border border-dark-normal rounded-20 px-13 py-13 text-center flex flex-col gap-[40px] lg:px-4 lg:py-8 md:px-8 md:py-8 sm:px-8 sm:py-8 box-out">
+                            class="w-[100%] h-[stretch] bg-dark-void border border-dark-normal rounded-20 px-13 py-13 text-center flex flex-col gap-[40px] lg:px-4 lg:py-8 md:px-8 md:py-8 sm:px-8 sm:py-8">
                             <h2 class="text-2xl text-left font-medium leading-[1.2em]">Education</h2>
-                            <div class="flex gap-20 justify-between text-left sm:flex-col sm:gap-[40px]">
-                                <div class="flex flex-col gap-[10px]">
-                                    <p class="text-base font-light text-white/60">2015 - 2019</p>
-                                    <h4 class="text-lg font-medium">Bachelor Degree in Psychology</h4>
-                                    <p class="text-base font-light text-white/60">University of California</p>
+                            
+                            <div class="marquee-wrapper overflow-hidden">
+                                    <div class="marquee-inner">
+                                        <div class="marquee-list flex gap-[10px] animate-marquee-left relative text-sm lg:text-sm md:text-sm sm:text-sm">
+                                            <div class="marquee-inner-box flex gap-[10px]">
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">WordPress</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">WooCommerce</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">Elementor</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">ACF</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">GoHighLevel</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">Webflow</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">ClickFunnels</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">Checkout Champ</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">HTML</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">CSS</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">Bootstrap</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">Tailwind</span>
+                                            </div>
+                                            <div class="marquee-inner-box flex gap-[10px]">
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">WordPress</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">WooCommerce</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">Elementor</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">ACF</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">GoHighLevel</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">Webflow</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">ClickFunnels</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">Checkout Champ</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">HTML</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">CSS</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">Bootstrap</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">Tailwind</span>
+                                            </div>
+                                            <div class="marquee-inner-box flex gap-[10px]">
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">WordPress</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">WooCommerce</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">Elementor</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">ACF</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">GoHighLevel</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">Webflow</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">ClickFunnels</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">Checkout Champ</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">HTML</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">CSS</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">Bootstrap</span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max">Tailwind</span>
+                                            </div>
+                                        </div>
+                                    </div>
                                 </div>
-                                <div class="flex flex-col gap-[10px]">
-                                    <p class="text-base font-light text-white/60">2015 - 2019</p>
-                                    <h4 class="text-lg font-medium">Bachelor Degree in Psychology</h4>
-                                    <p class="text-base font-light text-white/60">University of California</p>
+
+                                <div class="marquee-wrapper overflow-hidden">
+                                    <div class="marquee-inner">
+                                        <div class="marquee-list flex gap-[10px] relative animate-marquee-right justify-end">
+                                            <div class="marquee-inner-box flex gap-[10px]">
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/wordpress.svg" alt="" class="h-[30px] brightness-[100] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/webflow.svg" alt="" class="h-[30px] brightness-[100] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/wix.svg" alt="" class="h-[30px] brightness-[100] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/squarespace.svg" alt="" class="h-[30px] brightness-[100] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/woocommerce-new.svg" alt="" class="h-[30px] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/elementor.svg" alt="" class="h-[30px] brightness-[100] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/html5-2.svg" alt="" class="h-[30px] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/css3-1.svg" alt="" class="h-[30px] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/bootstrap-4.svg" alt="" class="h-[30px] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/tailwind-css-1-2.svg" alt="" class="h-[30px] brightness-[100] lg:h-[20px] md:h-[20px]"></span>
+                                            </div>
+                                            <div class="marquee-inner-box flex gap-[10px]">
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/wordpress.svg" alt="" class="h-[30px] brightness-[100] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/webflow.svg" alt="" class="h-[30px] brightness-[100] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/wix.svg" alt="" class="h-[30px] brightness-[100] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/squarespace.svg" alt="" class="h-[30px] brightness-[100] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/woocommerce-new.svg" alt="" class="h-[30px] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/elementor.svg" alt="" class="h-[30px] brightness-[100] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/html5-2.svg" alt="" class="h-[30px] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/css3-1.svg" alt="" class="h-[30px] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/bootstrap-4.svg" alt="" class="h-[30px] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/tailwind-css-1-2.svg" alt="" class="h-[30px] brightness-[100] lg:h-[20px] md:h-[20px]"></span>
+                                            </div>
+                                            <div class="marquee-inner-box flex gap-[10px]">
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/wordpress.svg" alt="" class="h-[30px] brightness-[100] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/webflow.svg" alt="" class="h-[30px] brightness-[100] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/wix.svg" alt="" class="h-[30px] brightness-[100] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/squarespace.svg" alt="" class="h-[30px] brightness-[100] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/woocommerce-new.svg" alt="" class="h-[30px] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/elementor.svg" alt="" class="h-[30px] brightness-[100] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/html5-2.svg" alt="" class="h-[30px] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/css3-1.svg" alt="" class="h-[30px] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/bootstrap-4.svg" alt="" class="h-[30px] lg:h-[20px] md:h-[20px]"></span>
+                                                <span class="px-3 py-2 border rounded-[8px] border-dark-normal w-max"><img src="image/tailwind-css-1-2.svg" alt="" class="h-[30px] brightness-[100] lg:h-[20px] md:h-[20px]"></span>
+                                            </div>
+
+                                        </div>
+                                    </div>
                                 </div>
-                            </div>
 
                         </div>
 

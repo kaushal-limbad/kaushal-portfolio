@@ -64,10 +64,10 @@
 
         @keyframes marqueeLeft {
             0% {
-                left: 0;
+                transform: translateX(0%);
             }
             100% {
-                left: -149%;
+                transform: translateX(-266%);
             }
         }
 
@@ -87,10 +87,10 @@
 
         @keyframes marqueeright {
             0% {
-                left: 0;
+                transform: translateX(0%);
             }
             100% {
-                left: 68%;
+                transform: translateX(136.5%);
             }
         }
 
@@ -157,8 +157,8 @@
                         <a href="" class="bg-purple px-6 py-3 block rounded-[50px]">Let’s Talk</a>
                     </div>
                     <button id="menu-btn" class="hidden text-3xl font-FontAwesome sm:flex">
-                        <span id="open-btn"></span>
-                        <span id="close-btn"></span>
+                        <span id="open-btn"><i class="fa-solid fa-bars"></i></span>
+                        <span id="close-btn"><i class="fa-solid fa-xmark"></i></span>
                     </button>
                     <div class="w-[100%] hidden sm:flex flex-col gap-[40px]" id="mobile-menu">
                         <div class="header-menu-box sm:pt-5 border-t-1 border-light-normal sm:mt-5">
