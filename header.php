@@ -35,7 +35,7 @@
         /* background color */
         --color-stark-darkness: #0A090D;
         --color-blue-charcoal: #222426;
-        --color-purple: #9747FF;
+        --color-purple: #D4AF6A;
         --color-dark-void: #141316;
 
         /* border radius */
@@ -122,7 +122,7 @@
     height: 100vh;
     z-index: 0;
     pointer-events: none;
-    opacity: 0.3;
+    opacity: 0.2;
 }
 </style>
 </head>
@@ -142,7 +142,7 @@
                 <div
                     class="bg-blue-charcoal px-10 py-4 rounded-20 border border-light-normal shadow-normal flex justify-between gap-20 items-center sm:flex-wrap sm:gap-[0px]">
                     <div class="w-[120px]">
-                        <a href="index.php"><img src="image/BentoX-3.webp" alt=""></a>
+                        <a href="index.php"><img src="image/Kaushal-logo.png" alt=""></a>
                     </div>
                     <div class="header-menu-box sm:hidden">
                         <ul class="flex gap-[40px] text-base font-medium">
@@ -154,7 +154,7 @@
                         </ul>
                     </div>
                     <div class="sm:hidden">
-                        <a href="" class="bg-purple px-6 py-3 block rounded-[50px]">Let’s Talk</a>
+                        <a href="" class="bg-purple px-6 py-3 block rounded-[50px] text-black font-medium">Let’s Talk</a>
                     </div>
                     <button id="menu-btn" class="hidden text-3xl font-FontAwesome sm:flex">
                         <span id="open-btn"><i class="fa-solid fa-bars"></i></span>
@@ -171,7 +171,7 @@
                         </ul>
                         </div>
                         <div class="">
-                        <a href="contact.html" class="bg-purple px-6 py-3 block rounded-[50px] text-center">Let’s Talk</a>
+                        <a href="contact.html" class="bg-purple px-6 py-3 block rounded-[50px] text-center text-black">Let’s Talk</a>
                         </div>
                     </div>
                 </div>

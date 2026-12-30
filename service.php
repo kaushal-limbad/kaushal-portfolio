@@ -8,8 +8,8 @@
                 <div class="grid grid-cols-2 gap-20 sm:grid-cols-1">
                     <div class="w-[100%] h-[stretch] bg-dark-void border border-dark-normal rounded-20 px-13 py-13 text-center flex flex-col gap-[40px] lg:px-4 lg:py-8 md:px-8 md:py-8 sm:px-8 sm:py-8 box-out">
                         <h3 class="flex flex-col text-3xl text-left font-medium">WordPress<span class="ms-7 lg:ms-6">Development</span></h3>
-                        <div class="w-[100px] h-[100px] rounded-[50px] border border-[#9747ff] flex justify-center items-center">
-                            <img src="image/social.png" alt="" class="w-[60px]">
+                        <div class="w-[100px] h-[100px] rounded-[50px] border border-[#D4AF6A] flex justify-center items-center">
+                            <img src="image/social-1.png" alt="" class="w-[60px]">
                         </div>
                         <p class="text-white/70 text-left font-light text-lg">
                             Building and customizing WordPress websites with responsive layouts and user-friendly designs. I work with WordPress and website-building tools to create professional websites for different business needs.
@@ -18,8 +18,8 @@
 
                     <div class="w-[100%] h-[stretch] bg-dark-void border border-dark-normal rounded-20 px-13 py-13 text-center flex flex-col gap-[40px] lg:px-4 lg:py-8 md:px-8 md:py-8 sm:px-8 sm:py-8 box-out">
                         <h3 class="flex flex-col text-3xl text-left font-medium">WooCommerce<span class="ms-7 lg:ms-6">Development</span></h3>
-                        <div class="w-[100px] h-[100px] rounded-[50px] border border-[#9747ff] flex justify-center items-center">
-                            <img src="image/purchase.png" alt="" class="w-[60px]">
+                        <div class="w-[100px] h-[100px] rounded-[50px] border border-[#D4AF6A] flex justify-center items-center">
+                            <img src="image/purchase-1.png" alt="" class="w-[60px]">
                         </div>
                         <p class="text-white/70 text-left font-light text-lg">
                             Creating and customizing WooCommerce stores with product pages, shopping functionality and responsive layouts to provide a smooth online shopping experience.
@@ -28,8 +28,8 @@
 
                     <div class="w-[100%] h-[stretch] bg-dark-void border border-dark-normal rounded-20 px-13 py-13 text-center flex flex-col gap-[40px] lg:px-4 lg:py-8 md:px-8 md:py-8 sm:px-8 sm:py-8 box-out">
                         <h3 class="flex flex-col text-3xl text-left font-medium">GoHighLevel<span class="ms-7 lg:ms-6">Development</span></h3>
-                        <div class="w-[100px] h-[100px] rounded-[50px] border border-[#9747ff] flex justify-center items-center">
-                            <img src="image/program.png" alt="" class="w-[60px]">
+                        <div class="w-[100px] h-[100px] rounded-[50px] border border-[#D4AF6A] flex justify-center items-center">
+                            <img src="image/program-1.png" alt="" class="w-[60px]">
                         </div>
                         <p class="text-white/70 text-left font-light text-lg">
                             Working with GoHighLevel to build landing pages, funnels, forms and workflow automations that help businesses manage leads and improve their customer follow-up processes.
@@ -38,8 +38,8 @@
 
                     <div class="w-[100%] h-[stretch] bg-dark-void border border-dark-normal rounded-20 px-13 py-13 text-center flex flex-col gap-[40px] lg:px-4 lg:py-8 md:px-8 md:py-8 sm:px-8 sm:py-8 box-out">
                         <h3 class="flex flex-col text-3xl text-left font-medium">Web<span class="ms-7 lg:ms-6">Development</span></h3>
-                        <div class="w-[100px] h-[100px] rounded-[50px] border border-[#9747ff] flex justify-center items-center">
-                            <img src="image/responsive-app.png" alt="" class="w-[60px]">
+                        <div class="w-[100px] h-[100px] rounded-[50px] border border-[#D4AF6A] flex justify-center items-center">
+                            <img src="image/responsive-app-1.png" alt="" class="w-[60px]">
                         </div>
                         <p class="text-white/70 text-left font-light text-lg">
                             Developing responsive and user-friendly websites using platforms such as Webflow and ClickFunnels, along with front-end technologies like HTML, CSS and Bootstrap.
@@ -55,7 +55,7 @@
                 <div class="flex gap-20 lg:flex-wrap md:flex-wrap sm:flex-wrap">
                     <div class="w-[25%] flex flex-col gap-20 lg:w-[48.9%] md:w-[48.5%] sm:w-[100%] lg:order-2 md:order-2 sm:order-2 box-out">
                         <div
-                            class="w-[100%] h-[stretch] bg-dark-void border border-dark-normal rounded-20 px-13 py-13 text-center flex flex-col gap-[20px] lg:px-4 lg:py-8 md:px-8 md:py-8 sm:px-8 sm:py-8">
+                            class="w-[100%] h-[stretch] bg-dark-void border border-dark-normal rounded-20 px-13 py-13 text-center flex flex-col gap-[20px] lg:px-4 lg:py-8 md:px-8 md:py-8 sm:px-8 sm:py-8 justify-between">
                             <div class="flex gap-20 justify-center">
                                         <a href="https://www.linkedin.com/in/kaushal-limbad/" target="_blank"
                                             class="block w-[100px] h-[100px] min-w-[100px] border rounded-[50%] border-mine-shaft-normal flex justify-center items-center lg:w-[80px] lg:h-[80px] lg:min-w-[80px] md:w-[80px] md:h-[80px] md:min-w-[80px]">
@@ -92,7 +92,7 @@
                                         </a>
                                     </div>
 
-                                    <a href="#" class="text-base font-medium flex justify-between items-center sm:text-lg">
+                                    <a href="/about.php" class="text-base font-medium flex justify-between items-center sm:text-lg">
                                         Profiles
                                         <svg width="48" height="30" viewBox="0 0 58 40" fill="none" xmlns="http://www.w3.org/2000/svg">
                                             <path d="M19.7674 28.2202C21.6527 32.4019 24.9182 35.8085 29.0165 37.8689C33.1148 39.9293 37.7968 40.5183 42.2777 39.5372C46.7587 38.5561 50.7661 36.0645 53.6285 32.48C56.4908 28.8955 58.034 24.4361 57.9994 19.8492C57.9648 15.2622 56.3545 10.8266 53.4385 7.28568C50.5224 3.74481 46.4778 1.31394 41.9825 0.400527C37.4873 -0.512885 32.8147 0.146678 28.748 2.26866C24.6812 4.39065 21.4675 7.84608 19.6455 12.0558L20.7467 12.5324C22.4595 8.57532 25.4804 5.32721 29.3031 3.33255C33.1259 1.33788 37.5181 0.717889 41.7436 1.5765C45.9691 2.4351 49.771 4.72012 52.5122 8.04854C55.2533 11.377 56.7669 15.5465 56.7995 19.8582C56.832 24.1699 55.3814 28.3618 52.6908 31.7312C50.0002 35.1006 46.2331 37.4427 42.0211 38.3649C37.809 39.2872 33.4079 38.7335 29.5555 36.7967C25.7031 34.86 22.6335 31.6578 20.8613 27.727L19.7674 28.2202Z" fill="white"></path>
@@ -204,7 +204,7 @@
 
                     </div>
 
-                    <a href="#"
+                    <a href="/contact.php"
                                     class="w-[25%] bg-dark-void border border-dark-normal rounded-20 px-8 py-8 text-center flex flex-col gap-[40px] block justify-between lg:px-4 lg:gap-[20px] lg:w-[48.9%] lg:order-3 md:order-3 md:w-[48.5%] sm:w-[100%] md:px-8 md:py-8 sm:order-3 sm:px-8 sm:py-8 box-out">
                                     <h2 class="text-2xl font-medium text-left flex flex-col sm:text-2xl">Work with<span
                                             class="ms-7 lg:ms-6">Kaushal Limbad...!s</span></h2>

@@ -2,7 +2,7 @@
             <div class="max-w-1320 mx-auto px-3 lg:max-w-[960px]">
                 <div class="flex justify-between gap-20 sm:flex-col">
                     <div>
-                        <h5 class="text-lg font-medium md:text-[16px] sm:text-center sm:text-sm">Copyright © 2024 <span class="text-purple">BentoX</span> - All Rights Reserved</h5>
+                        <h5 class="text-lg font-medium md:text-[16px] sm:text-center sm:text-sm">Copyright © 2026 <span class="text-purple">Kaushal</span> - All Rights Reserved</h5>
                     </div>
 
                     <div class="flex gap-[50px] md:gap-[30px] sm:gap-[15px] sm:justify-center sm:text-sm">
@@ -210,7 +210,36 @@
     ScrollTrigger.refresh();
 </script>
 
+<script>
+    emailjs.init({
+    publicKey: "MvH-9RMPO6RpMRera",
+});
+
+document.getElementById("contact-form")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    emailjs.sendForm(
+        "service_o06ic9c",
+        "template_8klaomt",
+        this
+    ).then(() => {
+        alert("Message sent successfully!");
+        this.reset();
+    }).catch((error) => {
+        alert("Failed to send message.");
+        console.error(error);
+    });
+
+});
+</script>
+
 <script src="js/include.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+
+
 
 </body>
 
