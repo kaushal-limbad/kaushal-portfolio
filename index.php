@@ -20,7 +20,7 @@
                                     <a href="/about.php"
                                         class="bg-purple block px-5 py-3 rounded-[10px] text-base font-medium sm:text-lg text-black">I’m
                                         Kaushal Limbad</a>
-                                    <a href="#" class="text-base font-medium flex justify-between items-center sm:text-lg">
+                                    <a href="image/Kaushal-CV.pdf" target="_blank" class="text-base font-medium flex justify-between items-center sm:text-lg">
                                         Download Resume
                                         <svg width="48" height="30" viewBox="0 0 58 40" fill="none"
                                             xmlns="http://www.w3.org/2000/svg">
@@ -329,7 +329,7 @@
                                     <h2 class="text-2xl font-medium text-left flex flex-col md:text-2xl">See My<span
                                             class="ms-7">Latest Works</span></h2>
 
-                                            <img src="image/latest-work1.webp" alt="">
+                                            <img src="image/latest-work-1.webp" alt="">
 
                                     <div class="text-base font-medium flex justify-between items-center sm:text-lg">
                                         All Projects
