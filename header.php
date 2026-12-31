@@ -4,7 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Kaushal Limbad | WordPress & GoHighLevel Developer</title>
+    <meta name="description" content="I'm Kaushal Limbad, a WordPress and GoHighLevel Developer with 4+ years of experience building responsive websites, WooCommerce stores, funnels and automation solutions.">
+    <!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
+<link rel="shortcut icon" href="/favicon.ico">
+
+<!-- Apple Touch Icon -->
+<link rel="apple-touch-icon" sizes="180x180" href="/favicon.png">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/ScrollTrigger.min.js"></script>
@@ -61,15 +69,25 @@
         /* animation */
 
         --animate-marquee-left: marqueeLeft 25s linear infinite;
+    --animate-marquee-right: marqueeRight 25s linear infinite;
 
-        @keyframes marqueeLeft {
-            0% {
-                transform: translateX(0%);
-            }
-            100% {
-                transform: translateX(-266%);
-            }
+    @keyframes marqueeLeft {
+        from {
+            transform: translateX(0);
         }
+        to {
+            transform: translateX(-50%);
+        }
+    }
+
+    @keyframes marqueeRight {
+        from {
+            transform: translateX(-50%);
+        }
+        to {
+            transform: translateX(0);
+        }
+    }
 
         --animate-marquee-left2: marqueeLeft2 15s linear infinite;
 
@@ -83,16 +101,6 @@
         }
 
 
-        --animate-marquee-right: marqueeright 15s linear infinite;
-
-        @keyframes marqueeright {
-            0% {
-                transform: translateX(0%);
-            }
-            100% {
-                transform: translateX(136.5%);
-            }
-        }
 
     }
 
@@ -123,6 +131,18 @@
     z-index: 0;
     pointer-events: none;
     opacity: 0.2;
+}
+
+.marquee-wrapper {
+    width: 100%;
+    overflow: hidden;
+}
+
+.marquee-list {
+    display: flex;
+    width: max-content;
+    flex-wrap: nowrap;
+    will-change: transform;
 }
 </style>
 </head>

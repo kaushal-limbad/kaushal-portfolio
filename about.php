@@ -163,8 +163,8 @@
                             </div>
 
                             <div>
-                                <h3 class="text-[48px] font-medium">00</h3>
-                                <p class="text-base text-white/60 font-light">UNHAPPY CLIENTS</p>
+                                <h3 class="text-[48px] font-medium">100%</h3>
+                                <p class="text-base text-white/60 font-light">CLIENT SATISFACTION</p>
                             </div>
 
                         </div>
@@ -228,7 +228,7 @@
                     <div class="w-[50%] flex flex-col gap-20 lg:w-[100%] md:w-[100%] sm:w-[100%] lg:order-1 md:order-1 sm:order-1 box-out">
                         <div
                             class="w-[100%] h-[stretch] bg-dark-void border border-dark-normal rounded-20 px-13 py-13 text-center flex flex-col gap-[40px] lg:px-4 lg:py-8 md:px-8 md:py-8 sm:px-8 sm:py-8">
-                            <h2 class="text-2xl text-left font-medium leading-[1.2em]">Education</h2>
+                            <h2 class="text-2xl text-left font-medium leading-[1.2em]">Skills & Tools</h2>
                             
                             <div class="marquee-wrapper overflow-hidden">
                                     <div class="marquee-inner">
