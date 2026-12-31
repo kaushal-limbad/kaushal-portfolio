@@ -7,12 +7,9 @@
     <title>Kaushal Limbad | WordPress & GoHighLevel Developer</title>
     <meta name="description" content="I'm Kaushal Limbad, a WordPress and GoHighLevel Developer with 4+ years of experience building responsive websites, WooCommerce stores, funnels and automation solutions.">
     <!-- Favicon -->
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
-<link rel="shortcut icon" href="/favicon.ico">
-
-<!-- Apple Touch Icon -->
-<link rel="apple-touch-icon" sizes="180x180" href="/favicon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/image/favicon.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/image/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/image/favicon.png">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/ScrollTrigger.min.js"></script>
