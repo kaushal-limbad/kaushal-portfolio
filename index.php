@@ -142,7 +142,7 @@
                                         </a>
                                     </div>
                                     <a href="/service" class="text-[40px] font-medium flex gap-[10px] items-center lg:text-[32px] md:text-[32px] sm:text-[22px]">Things I’m good at <img src="image/like.png" alt="" class="w-[50px]"></a>
-                                    <a href="#" class="text-base font-medium flex justify-between items-center sm:text-lg">
+                                    <a href="/service" class="text-base font-medium flex justify-between items-center sm:text-lg">
                                         All Services
                                         <svg width="48" height="30" viewBox="0 0 58 40" fill="none"
                                             xmlns="http://www.w3.org/2000/svg">
