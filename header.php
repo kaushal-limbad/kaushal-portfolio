@@ -188,7 +188,7 @@
                         </ul>
                         </div>
                         <div class="">
-                        <a href="contact.html" class="bg-purple px-6 py-3 block rounded-[50px] text-center text-black">Let’s Talk</a>
+                        <a href="image/Kaushal-CV.pdf" target="_blank" class="bg-purple px-6 py-3 block rounded-[50px] text-center text-black">View My Resume</a>
                         </div>
                     </div>
                 </div>
