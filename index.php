@@ -17,7 +17,7 @@
                                     <div class="relative flex justify-center">
                                         <img src="image/kaushal-new.png" alt="" class="rounded-[50%] w-[150px]">
                                     </div>
-                                    <a href="/about.php"
+                                    <a href="/about"
                                         class="bg-purple block px-5 py-3 rounded-[10px] text-base font-medium sm:text-lg text-black">I’m
                                         Kaushal Limbad</a>
                                     <a href="image/Kaushal-CV.pdf" target="_blank" class="text-base font-medium flex justify-between items-center sm:text-lg">
@@ -34,7 +34,7 @@
                                     </a>
                                 </div>
 
-                                <a href="/service.php"
+                                <a href="/service"
                                     class="bg-dark-void border border-dark-normal rounded-20 px-8 py-8 text-center flex flex-col gap-[100px] block lg:gap-[40px] lg:px-4 sm:gap-[60px] box-out h-[stretch]">
                                     <h2 class="text-2xl font-medium text-left sm:text-2xl flex flex-col">What I Bring <span
                                             class="ms-7 lg:ms-6">to the Table</span></h2>
@@ -62,7 +62,7 @@
                                     class="w-[48%] bg-dark-void border border-dark-normal rounded-20 px-8 py-8 text-center flex flex-col gap-[10px] lg:w-[47%] lg:px-4 md:w-[47%] sm:w-[100%] box-out">
 
                                     <h4 class="text-2xl text-left text-purple font-medium lg:text-lg md:text-lg sm:text-2xl">Title</h4>
-                                    <h2 class="text-[40px] text-left font-medium leading-[128%] lg:text-[30px] md:text-[30px] sm:text-[32px]"><a href="/about.php" class="flex flex-col">Wordpress <span
+                                    <h2 class="text-[40px] text-left font-medium leading-[128%] lg:text-[30px] md:text-[30px] sm:text-[32px]"><a href="/about" class="flex flex-col">Wordpress <span
                                                 class="ms-7 text-white/60 lg:ms-6">Devloper</span></a></h2>
 
                                 </div>
@@ -106,7 +106,7 @@
                                         </a>
                                     </div>
 
-                                    <a href="/about.php" class="text-base font-medium flex justify-between items-center sm:text-lg">
+                                    <a href="/about" class="text-base font-medium flex justify-between items-center sm:text-lg">
                                         Profiles
                                         <svg width="48" height="30" viewBox="0 0 58 40" fill="none"
                                             xmlns="http://www.w3.org/2000/svg">
@@ -141,7 +141,7 @@
                                             <h4 class="text-base text-center lg:text-sm md:text-sm sm:text-sm">Website Development</h4>
                                         </a>
                                     </div>
-                                    <a href="/service.php" class="text-[40px] font-medium flex gap-[10px] items-center lg:text-[32px] md:text-[32px] sm:text-[22px]">Things I’m good at <img src="image/like.png" alt="" class="w-[50px]"></a>
+                                    <a href="/service" class="text-[40px] font-medium flex gap-[10px] items-center lg:text-[32px] md:text-[32px] sm:text-[22px]">Things I’m good at <img src="image/like.png" alt="" class="w-[50px]"></a>
                                     <a href="#" class="text-base font-medium flex justify-between items-center sm:text-lg">
                                         All Services
                                         <svg width="48" height="30" viewBox="0 0 58 40" fill="none"
@@ -259,7 +259,7 @@
 
                             </div>
 
-                                <a href="/contact.php"
+                                <a href="/contact"
                                     class="w-[33%] bg-dark-void border border-dark-normal rounded-20 px-8 py-8 text-center flex flex-col gap-[40px] block justify-between lg:px-4 lg:gap-[20px] sm:w-[100%] box-out">
                                     <h2 class="text-2xl font-medium text-left flex flex-col sm:text-2xl">Work with<span
                                             class="ms-7 lg:ms-6">Kaushal Limbad...!s</span></h2>
@@ -324,7 +324,7 @@
                         </div>
 
 
-                        <a href="/project.php"
+                        <a href="/project"
                                     class="bg-dark-void border border-dark-normal rounded-20 px-8 py-8 text-center flex flex-col gap-[20px] block justify-between lg:px-4 box-out">
                                     <h2 class="text-2xl font-medium text-left flex flex-col md:text-2xl">See My<span
                                             class="ms-7">Latest Works</span></h2>

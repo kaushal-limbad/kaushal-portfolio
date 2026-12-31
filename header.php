@@ -159,19 +159,19 @@
                 <div
                     class="bg-blue-charcoal px-10 py-4 rounded-20 border border-light-normal shadow-normal flex justify-between gap-20 items-center sm:flex-wrap sm:gap-[0px]">
                     <div class="w-[120px]">
-                        <a href="index.php"><img src="image/Kaushal-logo.png" alt=""></a>
+                        <a href="/"><img src="image/Kaushal-logo.png" alt=""></a>
                     </div>
                     <div class="header-menu-box sm:hidden">
                         <ul class="flex gap-[40px] text-base font-medium">
-                            <li class=""><a href="index.php">Home</a></li>
-                            <li class=""><a href="about.php">About</a></li>
-                            <li class=""><a href="service.php">Service</a></li>
-                            <li class=""><a href="project.php">Project</a></li>
-                            <li class=""><a href="contact.php">Contact</a></li>
+                            <li class=""><a href="/">Home</a></li>
+                            <li class=""><a href="/about">About</a></li>
+                            <li class=""><a href="/service">Service</a></li>
+                            <li class=""><a href="/project">Project</a></li>
+                            <li class=""><a href="/contact">Contact</a></li>
                         </ul>
                     </div>
                     <div class="sm:hidden">
-                        <a href="" class="bg-purple px-6 py-3 block rounded-[50px] text-black font-medium">Let’s Talk</a>
+                        <a href="image/Kaushal-CV.pdf" target="_blank" class="bg-purple px-6 py-3 block rounded-[50px] text-black font-medium">View My Resume</a>
                     </div>
                     <button id="menu-btn" class="hidden text-3xl font-FontAwesome sm:flex">
                         <span id="open-btn"><i class="fa-solid fa-bars"></i></span>
@@ -180,11 +180,11 @@
                     <div class="w-[100%] hidden sm:flex flex-col gap-[40px]" id="mobile-menu">
                         <div class="header-menu-box sm:pt-5 border-t-1 border-light-normal sm:mt-5">
                         <ul class="flex gap-[40px] text-base font-medium flex-col text-center">
-                            <li class=""><a href="index.php">Home</a></li>
-                            <li class=""><a href="about.php">About</a></li>
-                            <li class=""><a href="service.php">Service</a></li>
-                            <li class=""><a href="project.php">Project</a></li>
-                            <li class=""><a href="contact.php">Contact</a></li>
+                            <li class=""><a href="/">Home</a></li>
+                            <li class=""><a href="/about">About</a></li>
+                            <li class=""><a href="/service">Service</a></li>
+                            <li class=""><a href="/project">Project</a></li>
+                            <li class=""><a href="/contact">Contact</a></li>
                         </ul>
                         </div>
                         <div class="">

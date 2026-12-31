@@ -1,3 +1,25 @@
 {
-  "framework": "container"
+  "framework": "container",
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/index.php"
+    },
+    {
+      "source": "/about",
+      "destination": "/about.php"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.php"
+    },
+    {
+      "source": "/project",
+      "destination": "/project.php"
+    },
+    {
+      "source": "/service",
+      "destination": "/service.php"
+    }
+  ]
 }

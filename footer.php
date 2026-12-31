@@ -6,11 +6,11 @@
                     </div>
 
                     <div class="flex gap-[50px] md:gap-[30px] sm:gap-[15px] sm:justify-center sm:text-sm">
-                        <a href="index.php" class="text-base">Home</a>
-                        <a href="about.php" class="text-base">About</a>
-                        <a href="service.php" class="text-base">Service</a>
-                        <a href="project.php" class="text-base">Project</a>
-                        <a href="contact.php" class="text-base">Contact</a>
+                        <a href="/" class="text-base">Home</a>
+                        <a href="/about" class="text-base">About</a>
+                        <a href="/service" class="text-base">Service</a>
+                        <a href="/project" class="text-base">Project</a>
+                        <a href="/contact" class="text-base">Contact</a>
                     </div>
                 </div>
             </div>
